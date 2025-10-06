@@ -1,0 +1,1 @@
+Static files (CSS/JS/Images) for CoinVault project can be placed here.
